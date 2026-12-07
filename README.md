@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Moiz Ali Abedin — Senior Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,55:6D28D9,100:0891B2&amp;height=210&amp;section=header&amp;text=Moiz%20Ali%20Abedin&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=34&amp;desc=Senior%20Software%20Engineer%20%7C%20Backend%20%26%20AI%20Systems&amp;descSize=17&amp;descAlignY=56" />
+  <img width="100%" alt="Moiz Ali Abedin — Senior Software Engineer" src="./banner.png" />
 </p>
 
 <h2 align="center">Engineering scalable systems. Building intelligent products.</h2>
@@ -95,5 +95,5 @@ Much of my production engineering work lives in private repositories. This overv
   <a href="https://www.linkedin.com/in/moizaliabedin/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
 </p>
 <p align="center">
-  <img width="100%" alt="Decorative footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,55:6D28D9,100:0891B2&amp;height=110&amp;section=footer" />
+  <img width="100%" alt="Decorative footer" src="./footer.png" />
 </p>
